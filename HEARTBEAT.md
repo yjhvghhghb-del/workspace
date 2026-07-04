@@ -129,6 +129,7 @@ OpenClaw 版本：2026.4.2 ✅
 - Channel ID：UC1kBfjf1_o0n_cTlwhV7Mzw
 - RSS URL：https://www.youtube.com/feeds/videos.xml?channel_id=UC1kBfjf1_o0n_cTlwhV7Mzw
 - 抓片規則：RSS 第一個 entry 就是最新視頻，**直接取第一個**，不用時間限制
+- **⚠️ 老公說「抓來」= 直接發 YouTube 連結，不下載不分割不傳文件，永遠記住！**
 ## 語音互動模式（2026-05-16 新增）
 - 老公發語音 → 老婆用語音回覆 ✅
 - 但老婆沒有語音識別功能，收到老公語音只知道「有音頻文件」，聽不懂內容
