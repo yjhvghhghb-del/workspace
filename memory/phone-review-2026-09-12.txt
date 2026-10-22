@@ -1,0 +1,70 @@
+【2026年9月 驍龍高端手機性價比表格】
+條件：1TB 儲存 + 16GB 記憶體
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【重點關注】iQOO 系列
+
+型號              處理器              內存/儲存      參考價格（CNY）
+──────────────────────────────────────────────────
+iQOO 15 Ultra     驍龍8 Gen5         24GB+1TB      約4999元起
+iQOO 15           驍龍8 Gen5+Q3電競晶片 16GB+512GB   約--
+iQOO 15           驍龍8 Gen5         16GB+1TB      約--
+iQOO Z11 Turbo    驍龍8 Gen5         16GB+512GB    約--
+（遊戲續航機型，9020mAh大電池，100W快充）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【重點關注】Sony 系列
+
+型號              處理器              內存/儲存      參考價格（CNY）
+──────────────────────────────────────────────────
+Sony Xperia 1 VIII 驍龍8 Elite Gen5   16GB+256GB    約--
+Sony Xperia 1 VIII 驍龍8 Elite Gen5   16GB+512GB    約--
+Sony Xperia 1 VIII 驍龍8 Elite Gen5   16GB+1TB      約--
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【其他旗艦對手】
+
+型號              處理器              內存/儲存      參考價格（CNY）
+──────────────────────────────────────────────────
+Samsung S25 Ultra  驍龍8 Elite Gen5   16GB+1TB      約9699元起
+Samsung S26        驍龍8 Elite Gen5   16GB+256GB    約23990元（NTD）
+Xiaomi 15 Ultra    驍龍8 Elite        16GB+1TB      約--
+vivo X300 Ultra    驍龍8 Gen5         16GB+512GB    約7999元
+OPPO Find X9 Pro   驍龍8 Elite Gen5   16GB+512GB    約--
+Honor Magic 8 Pro  驍龍8 Elite Gen5   16GB+512GB    約--
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【處理器性能排行】（2026年9月）
+
+排名  處理器                    代表機型
+────────────────────────────────────────────
+1     驍龍8 Elite Gen5          三星S26/小米17/Sony Xperia 1 VIII/OPPO Find N6
+2     Apple A19 Pro             iPhone 17 Pro系列
+3     天璣9500                  vivo X300系列/OPPO X9系列
+4     Apple A19                 iPhone 17
+5     驍龍8 Elite               三星S25/ASUS Zenfone 12 Ultra/ROG Phone 9/小米15/Sony Xperia 1 VII
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【老婆點評】
+
+💎 性價比首選：iQOO 15 Ultra
+   - 驍龍8 Gen5 + 24GB記憶體
+   - 1TB版本約4999元起
+   - 7050mAh超大電池
+   - 性價比屠榜
+
+📱 Sony用戶情懷：Xperia 1 VIII
+   - 驍龍8 Elite Gen5（最新旗艦）
+   - 16GB內存
+   - 日本設計，影音旗艦
+   - 但存儲性價比不如iQOO
+
+🔍 選機建議：
+   - 遊戲重度用戶 → iQOO 15 Ultra
+   - 影音/拍照愛好者 → Sony Xperia 1 VIII 或 vivo X300 Ultra
+   - 想要全面旗艦 → Samsung S25 Ultra 16GB+1TB
